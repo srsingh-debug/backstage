@@ -13,7 +13,7 @@ services:
       - POSTGRES_PASSWORD=postgres
       - NODE_ENV=production
     ports:
-      - '7007:7007'
+      - '9000:7007'
     depends_on:
       - db
 
