@@ -1,19 +1,20 @@
-version: '3.8'
+# version: '3.8'
 
 services:
   backstage:
     build:
       context: .
-      dockerfile: packages/backend/Dockerfile
+      dockerfile: Dockerfile
     image: backstage
     environment:
       - POSTGRES_HOST=db
       - POSTGRES_PORT=5432
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres
-      - NODE_ENV=production
+      - NODE_ENV=development
+      - BACKEND_SECRET=${BACKEND_SECRET}
     ports:
-      - '9000:7007'
+      - '7007:7007'
     depends_on:
       - db
 

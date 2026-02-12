@@ -46,13 +46,14 @@ const app = createApp({
       <SignInPage
         {...props}
         auto
-        providers={[
-          'guest',{
-          id: 'github-auth-provider',
-          title: 'github',
-          message: 'Sign in using github',
-          apiRef: githubAuthApiRef,
-        }]}
+        providers={['guest']}
+        // providers={[
+        //   'guest',{
+        //   id: 'github-auth-provider',
+        //   title: 'github new title',
+        //   message: 'Sign in using github',
+        //   apiRef: githubAuthApiRef,
+        // }]}
       />
     ),
   },
